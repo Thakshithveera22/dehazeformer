@@ -60,3 +60,11 @@ The adaptive setting did not clearly beat the best fixed setting held out from t
 - PSNR: higher means the result is closer to the ground truth.
 - SSIM: higher means structure and texture are closer to the ground truth.
 - CIEDE2000: lower means the colors are closer to the ground truth.
+
+## Run the demo
+
+    cd Haze_Removal_Demo_Website/08_Demo_Website
+    pip install -r requirements.txt
+    python app.py
+
+Then open http://127.0.0.1:5000 in a browser. The demo needs the DehazeFormer weights and the dataset. See DATA.md. If your folders are elsewhere, set DF_CODE_DIR, DF_CKPT or DF_DATA before running.
