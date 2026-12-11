@@ -4,7 +4,7 @@ Pick a hazy photo and see every step of the pipeline, then the final image next 
 
 Steps shown, in order: input, white balance, DehazeFormer-B, haze left map, brightness before and after the contrast boost, final result, ground truth, and a score table (PSNR, SSIM, CIEDE2000).
 
-## Run it (Windows, from this folder)
+## Run it (Windows, from the demo folder)
 
     pip install -r requirements.txt
     python app.py
@@ -13,13 +13,22 @@ Then open http://127.0.0.1:5000 in your browser.
 
 ## What it needs
 
-This folder sits inside DIP_Final_Project and uses these existing folders:
+Three locations, each set with an environment variable (the defaults in `pipeline.py` point at the original project layout, so set all three):
 
-- 02_Base_Paper_DehazeFormer/official_implementation (model code)
-- 03_Pretrained_Checkpoints/dehazeformer-b.pth (official outdoor weights, not trained)
-- 04_Dataset (O-HAZE and I-HAZE, for the sample list)
+| Variable | What to point it at |
+|---|---|
+| `DF_CODE_DIR` | The DehazeFormer code folder, `dip_final_v2/DehazeFormer_repo` in this repo |
+| `DF_CKPT` | The official outdoor weights file `dehazeformer-b.pth` (not trained here, see DATA.md) |
+| `DF_DATA` | A folder with `O-HAZE/` and `I-HAZE/`, each holding `hazy/` and `GT/` image folders |
 
-If your folders are elsewhere, set DF_CODE_DIR, DF_CKPT or DF_DATA before running.
+On Windows PowerShell, for example:
+
+    $env:DF_CODE_DIR = "..\dip_final_v2\DehazeFormer_repo"
+    $env:DF_CKPT = "C:\path\to\dehazeformer-b.pth"
+    $env:DF_DATA = "C:\path\to\dataset"
+    python app.py
+
+A Colab version is in `colab/`.
 
 ## Use your own photo
 
