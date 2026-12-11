@@ -68,3 +68,7 @@ The adaptive setting did not clearly beat the best fixed setting held out from t
     python app.py
 
 Then open http://127.0.0.1:5000 in a browser. The demo needs the DehazeFormer weights and the dataset. See DATA.md. If your folders are elsewhere, set DF_CODE_DIR, DF_CKPT or DF_DATA before running.
+
+## AI use
+
+AI tools helped with coding and with drafting the report text and slides. The full AI use statement is in the project report (Section 17).
