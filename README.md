@@ -34,3 +34,15 @@ These files are too large for GitHub or belong to other authors, so they are lef
 
 - DehazeFormer: Song et al., "Vision Transformers for Single Image Dehazing" (arXiv 2204.03883). Code in `dip_final_v2/DehazeFormer_repo/` is from the upstream project and keeps its own license and README.
 - O-HAZE and I-HAZE datasets belong to their original authors.
+
+## Main results (O-HAZE, 45 outdoor pairs)
+
+Numbers come from `dip_final_v2/results/story_check.md`. Each is the PSNR change in dB, with a 95% confidence interval.
+
+| Comparison | PSNR change | Images improved |
+|---|---|---|
+| DehazeFormer + proposed stage vs DehazeFormer | +0.362 (+0.254 to +0.472) | 40 of 45 |
+| White balance + DehazeFormer vs DehazeFormer | +1.305 | 43 of 45 |
+| White balance + DehazeFormer + proposed stage vs white balance + DehazeFormer | +0.476 | 42 of 45 |
+
+The adaptive setting did not clearly beat the best fixed setting held out from the data (+0.032 dB, interval from -0.048 to +0.136).
