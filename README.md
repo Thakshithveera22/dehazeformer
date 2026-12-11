@@ -10,15 +10,15 @@ No model was trained for this project. The DehazeFormer weights are the released
 
 | Path | Contents |
 |---|---|
-| `DIP_Project_Report.pdf` | Main written report, including the AI use disclosure |
-| `DIP_Project_Report_Visual.docx` / `.pdf` | Report with more figures |
-| `DIP_ppt.pptx`, `DIP_ppt2.pptx`, `dip_ppt1.pptx`, `ppts/` | Presentation decks and drafts |
+| `docs/DIP_Project_Report.pdf` | Main written report, including the AI use disclosure |
+| `docs/DIP_Project_Report_Visual.docx` / `.pdf` | Report with more figures |
+| `slides/` (final decks) and `slides/drafts/` | Presentation decks and drafts |
 | `Project_5_PD_L1_A100_Complete.ipynb` | Notebook with the pipeline and saved outputs |
 | `dip_final_v2/results/` | Tables (`tables/*.csv`), figures, galleries, `stage_log.md`, `story_check.md` and the extended results deck |
 | `dip_final_v2/DehazeFormer_repo/` | Upstream DehazeFormer code (models, configs, `test.py`, `train.py`) used to run the pretrained models |
 | `Haze_Removal_Demo_Website/` | Small Flask demo app (`08_Demo_Website/`) |
 | `web/` | Colab notebook and bundle for the demo |
-| `notes_project.docx` | Project notes |
+| `docs/notes_project.docx` | Project notes |
 
 ## What is not in this repo
 
