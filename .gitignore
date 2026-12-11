@@ -10,3 +10,5 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .DS_Store
+.repo_stage_tmp.tgz
+2204.03883v1*.pdf
