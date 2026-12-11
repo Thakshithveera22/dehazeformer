@@ -46,3 +46,17 @@ Numbers come from `dip_final_v2/results/story_check.md`. Each is the PSNR change
 | White balance + DehazeFormer + proposed stage vs white balance + DehazeFormer | +0.476 | 42 of 45 |
 
 The adaptive setting did not clearly beat the best fixed setting held out from the data (+0.032 dB, interval from -0.048 to +0.136).
+
+## Pipeline
+
+1. Input hazy photo
+2. White balance
+3. DehazeFormer-B (pretrained, outdoor weights)
+4. Adaptive lightness (contrast) stage
+5. Final image, compared with the ground truth photo
+
+## Metrics
+
+- PSNR: higher means the result is closer to the ground truth.
+- SSIM: higher means structure and texture are closer to the ground truth.
+- CIEDE2000: lower means the colors are closer to the ground truth.
