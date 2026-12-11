@@ -1,0 +1,8 @@
+numpy
+opencv-python
+scikit-image
+torch
+timm
+pytorch-msssim
+tqdm
+flask
