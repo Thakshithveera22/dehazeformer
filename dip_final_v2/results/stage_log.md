@@ -1,0 +1,49 @@
+- 2026-12-09T04:04:34 | setup | mode=full device=cuda out=/content/drive/MyDrive/dip_final_v2/results
+- 2026-12-09T04:04:35 | tests | all unit tests passed
+- 2026-12-09T04:06:20 | setup | mode=full device=cuda out=/content/drive/MyDrive/dip_final_v2/results
+- 2026-12-09T04:06:22 | tests | all unit tests passed
+- 2026-12-09T04:08:37 | setup | mode=full device=cuda out=/content/drive/MyDrive/dip_final_v2/results
+- 2026-12-09T04:08:38 | tests | all unit tests passed
+- 2026-12-09T04:08:41 | setup | mode=full device=cuda out=/content/drive/MyDrive/dip_final_v2/results
+- 2026-12-09T04:08:42 | tests | all unit tests passed
+- 2026-12-09T04:08:45 | setup | mode=full device=cuda out=/content/drive/MyDrive/dip_final_v2/results
+- 2026-12-09T04:08:47 | tests | all unit tests passed
+- 2026-12-09T04:09:01 | setup | mode=full device=cuda out=/content/drive/MyDrive/dip_final_v2/results
+- 2026-12-09T04:09:02 | tests | all unit tests passed
+- 2026-12-09T04:12:09 | prepare | datasets found: ['ihaze', 'ohaze']; skipped: ['nhhaze', 'densehaze', 'sots_out']; checkpoints: ['b', 'm', 's', 't']; skipped: ['l']
+- 2026-12-09T04:15:47 | inference | ohaze/b: variants ['raw', 'wb', 'stretch', 'wbstretch'] for 45 scenes in 214s
+- 2026-12-09T04:17:36 | tables | ohaze/b: PSNR over 53 rules x 45 scenes x 2 bases in 109s
+- 2026-12-09T04:25:24 | evaluate | ohaze/b core: 1152 renders in 468s
+- 2026-12-09T04:25:24 | core | ohaze/b: 18 CV/oracle pipelines + fixed pipelines done in 792s (extended=True)
+- 2026-12-09T04:28:48 | setup | mode=full profile=full device=cuda workers=8 out=/content/drive/MyDrive/dip_final_v2/results
+- 2026-12-09T04:28:50 | tests | all unit tests passed
+- 2026-12-09T04:29:01 | prepare | datasets found: ['ihaze', 'ohaze']; skipped: ['nhhaze', 'densehaze', 'sots_out']; checkpoints: ['b', 'm', 's', 't']; skipped: ['l']
+- 2026-12-09T04:30:03 | evaluate | ohaze/b colour: 499 renders in 219s
+- 2026-12-09T04:35:04 | evaluate | ohaze/b ablation: 720 renders in 301s
+- 2026-12-09T04:35:40 | inference | ohaze/t: variants ['raw', 'wb'] for 45 scenes in 35s
+- 2026-12-09T04:36:38 | evaluate | ohaze/b core: 1152 renders in 100s
+- 2026-12-09T04:36:39 | core | ohaze/b: 18 CV/oracle pipelines + fixed pipelines done in 442s (extended=True)
+- 2026-12-09T04:37:26 | evaluate | ohaze/b colour: 499 renders in 43s
+- 2026-12-09T04:38:28 | evaluate | ohaze/b ablation: 720 renders in 61s
+- 2026-12-09T04:41:19 | inference | ohaze/t: variants ['raw', 'wb'] for 45 scenes in 171s
+- 2026-12-09T04:42:14 | evaluate | ohaze/t core: 687 renders in 54s
+- 2026-12-09T04:42:14 | core | ohaze/t: 12 CV/oracle pipelines + fixed pipelines done in 226s (extended=False)
+- 2026-12-09T04:42:58 | inference | ohaze/s: variants ['raw', 'wb'] for 45 scenes in 54s
+- 2026-12-09T04:43:21 | tables | ohaze/s: PSNR over 53 rules x 45 scenes x 2 bases in 24s
+- 2026-12-09T04:44:14 | evaluate | ohaze/s core: 666 renders in 53s
+- 2026-12-09T04:44:14 | core | ohaze/s: 12 CV/oracle pipelines + fixed pipelines done in 120s (extended=False)
+- 2026-12-09T04:44:44 | tables | ohaze/s: PSNR over 53 rules x 45 scenes x 2 bases in 105s
+- 2026-12-09T04:45:10 | inference | ohaze/m: variants ['raw', 'wb'] for 45 scenes in 55s
+- 2026-12-09T04:45:35 | tables | ohaze/m: PSNR over 53 rules x 45 scenes x 2 bases in 24s
+- 2026-12-09T04:46:27 | evaluate | ohaze/m core: 656 renders in 53s
+- 2026-12-09T04:46:27 | core | ohaze/m: 12 CV/oracle pipelines + fixed pipelines done in 133s (extended=False)
+- 2026-12-09T04:49:21 | inference | ihaze/b: variants ['raw', 'wb'] for 30 scenes in 173s
+- 2026-12-09T04:49:35 | tables | ihaze/b: PSNR over 53 rules x 30 scenes x 2 bases in 15s
+- 2026-12-09T04:50:03 | evaluate | ihaze/b core: 447 renders in 27s
+- 2026-12-09T04:50:03 | core | ihaze/b: 12 CV/oracle pipelines + fixed pipelines done in 215s (extended=False)
+- 2026-12-09T04:51:24 | inference | ohaze/m: variants ['raw', 'wb'] for 45 scenes in 133s
+- 2026-12-09T04:51:50 | figures | 20 figure files, 45 gallery sheets
+- 2026-12-09T04:51:51 | deck | wrote /content/drive/MyDrive/dip_final_v2/results/dip_final_v2_deck.pptx
+- 2026-12-09T04:55:42 | evaluate | ohaze/m core: 656 renders in 257s
+- 2026-12-09T04:55:43 | core | ohaze/m: 12 CV/oracle pipelines + fixed pipelines done in 392s (extended=False)
+- 2026-12-09T04:57:14 | inference | ihaze/b: variants ['raw', 'wb'] for 30 scenes in 90s

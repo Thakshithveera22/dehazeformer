@@ -1,0 +1,6 @@
+dataset,folder,found,expected,status,where_to_get
+ohaze,/content/drive/MyDrive/dip_final_v2/data/ohaze,45,45,OK,https://data.vision.ee.ethz.ch/cvl/ntire18/o-haze/
+ihaze,/content/drive/MyDrive/dip_final_v2/data/ihaze,30,30,OK,https://data.vision.ee.ethz.ch/cvl/ntire18/i-haze/
+nhhaze,/content/drive/MyDrive/dip_final_v2/data/nhhaze,0,55,MISSING,https://data.vision.ee.ethz.ch/cvl/ntire20/nh-haze/
+densehaze,/content/drive/MyDrive/dip_final_v2/data/densehaze,0,55,MISSING,https://data.vision.ee.ethz.ch/cvl/ntire19/dense-haze/
+sots_out,/content/drive/MyDrive/dip_final_v2/data/sots_outdoor,0,500,MISSING,https://sites.google.com/view/reside-dehaze-datasets

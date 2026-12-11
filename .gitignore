@@ -1,0 +1,12 @@
+# Datasets, weights and caches (too large for GitHub; see README)
+ohaze-*.zip
+outdoor-*.zip
+results-*.zip
+dip_final_v2/data/
+dip_final_v2/ckpt/
+dip_final_v2/results/cache/
+*.pth
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

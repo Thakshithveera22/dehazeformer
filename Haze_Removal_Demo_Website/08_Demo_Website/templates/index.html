@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haze Removal Demo</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <h1>Haze Removal Demo</h1>
+  <p>White balance, then DehazeFormer-B, then a small contrast boost. Pick a photo and watch each step.</p>
+</header>
+
+<main>
+  <section class="panel" id="controls">
+    <div class="tabs">
+      <button class="tab active" data-tab="sample">Use a sample</button>
+      <button class="tab" data-tab="upload">Upload my own</button>
+    </div>
+
+    <div id="tab-sample" class="tabbody">
+      <label for="sampleSel">Sample photo (comes with ground truth)</label>
+      <select id="sampleSel"></select>
+    </div>
+
+    <div id="tab-upload" class="tabbody hidden">
+      <div class="two">
+        <div>
+          <label for="hazyFile">Hazy image (required)</label>
+          <input type="file" id="hazyFile" accept="image/*">
+        </div>
+        <div>
+          <label for="gtFile">Ground truth (optional, enables scores)</label>
+          <input type="file" id="gtFile" accept="image/*">
+        </div>
+      </div>
+    </div>
+
+    <div class="runrow">
+      <button id="runBtn">Remove haze</button>
+      <span id="status"></span>
+    </div>
+    <p class="hint">Large images are shrunk so the long side is 800 px, as in the project tests. On a CPU one photo takes about 10 to 60 seconds.</p>
+  </section>
+
+  <section id="results" class="hidden">
+    <h2>Step by step</h2>
+    <div class="grid" id="stageGrid">
+      <article class="card" id="c-input"><div class="num">Input</div><h3>Hazy photo</h3><p>The photo you gave. Nothing changed yet.</p><div class="imgwrap"><div class="ph">waiting</div></div></article>
+      <article class="card" id="c-wb"><div class="num">Step 1</div><h3>White balance</h3><p>Removes the colour tint (for example a blue cast). <span class="info"></span></p><div class="imgwrap"><div class="ph">waiting</div></div></article>
+      <article class="card" id="c-network"><div class="num">Step 2</div><h3>DehazeFormer</h3><p>The pretrained network removes some of the haze.</p><div class="imgwrap"><div class="ph">waiting</div></div></article>
+      <article class="card" id="c-hazemap"><div class="num">Step 3</div><h3>Haze left</h3><p>Gold means haze is still there, black means clear. Average amount r = <b class="rval">?</b>.</p><div class="imgwrap"><div class="ph">waiting</div></div></article>
+      <article class="card" id="c-light_before"><div class="num">Step 4a</div><h3>Brightness before</h3><p>Brightness only (no colour) of the network output. It looks flat.</p><div class="imgwrap"><div class="ph">waiting</div></div></article>
+      <article class="card" id="c-light_after"><div class="num">Step 4b</div><h3>Brightness after boost</h3><p>CLAHE adds local contrast. It is mixed in with strength r, so hazier images get more.</p><div class="imgwrap"><div class="ph">waiting</div></div></article>
+    </div>
+
+    <h2>Result</h2>
+    <div class="final">
+      <article class="card big" id="c-final"><div class="num gold">Final</div><h3>Final result</h3><div class="imgwrap"><div class="ph">waiting</div></div><div class="chips hidden" id="chips"></div></article>
+      <article class="card big" id="c-gt"><div class="num dark">Reference</div><h3>Ground truth</h3><div class="imgwrap"><div class="ph">not provided</div></div></article>
+    </div>
+
+    <div id="scoreBox" class="panel hidden">
+      <h2>Metric results (final result vs ground truth)</h2>
+      <table id="scoreTable">
+        <thead><tr><th>Image</th><th>PSNR (dB) &uarr;</th><th>SSIM &uarr;</th><th>CIEDE2000 &darr;</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <p class="hint">&uarr; higher is better, &darr; lower is better. PSNR is the overall closeness in dB, SSIM is structure, CIEDE2000 is colour error.</p>
+    </div>
+  </section>
+</main>
+
+<div id="lightbox" class="hidden"><img alt=""></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
